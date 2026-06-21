@@ -1,6 +1,6 @@
 # ⚡ Redrob — Intelligent Candidate Discovery & Ranking
 
-> **India Runs Data & AI Challenge** — Hackathon submission by [@sohamvashistha](https://github.com/sohamvashistha)
+> **India Runs Data & AI Challenge** — Hackathon submission by [sohamvashistha](https://github.com/soham-2020)
 
 [![HuggingFace Space](https://img.shields.io/badge/🤗%20Demo-HuggingFace%20Space-orange)](https://huggingface.co/spaces/sohamvashistha/redrob-ranker)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue)](https://python.org)
