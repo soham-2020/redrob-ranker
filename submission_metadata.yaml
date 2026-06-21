@@ -1,0 +1,63 @@
+team_name: "sohamvashistha"
+
+primary_contact:
+  name: "Soham Vashistha"
+  email: "sohamvashistha4@gmail.com"
+  phone: "+91-7303327361"
+
+team_members:
+  - name: "Soham Vashistha"
+    email: "sohamvashistha4@gmail.com"
+    role: "Solo Participant"
+
+github_repo: "https://github.com/sohamvashistha/redrob-ranker"
+sandbox_link: "https://huggingface.co/spaces/sohamvashistha/redrob-ranker"
+reproduce_command: "python rank.py"
+
+compute:
+  platform: "Windows 11 Local Machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude (Antigravity)"
+
+ai_usage_summary: |
+  Used Claude (via Antigravity) for architecture design and code generation.
+  No candidate data was fed to any LLM. All ranking is deterministic
+  rule-based Python running fully offline. Zero API calls during ranking.
+
+methodology_summary: |
+  Rule-based multi-signal ranker with four weighted components:
+
+  1. AI/ML Skills (35%) — Skills validated against career history text using
+     a trust multiplier. Skills with 0 endorsements and no career mention are
+     penalised as keyword stuffing. Proficiency and endorsement count modulate weight.
+
+  2. Career Quality (35%) — Production ML evidence in career descriptions
+     (ranking, retrieval, embeddings, inference, A/B testing). Rewards product-
+     company experience. Penalises full consulting careers (TCS/Wipro/Infosys/
+     Cognizant/Accenture/Capgemini). Checks job stability and education tier.
+
+  3. Platform Availability (20%) — open_to_work_flag, last_active_date recency,
+     recruiter_response_rate, notice_period_days, interview_completion_rate,
+     GitHub activity score, verified email/phone/LinkedIn.
+
+  4. Location (10%) — Pune/Noida/Delhi NCR/Mumbai/Hyderabad/Bengaluru preferred.
+     willing_to_relocate gives partial credit.
+
+  Hard penalties: full-consulting career (0.4x), ghost candidates inactive
+  >180d without open_to_work (0.5x). Runtime: ~35s for 100K candidates on CPU.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
