@@ -80,7 +80,7 @@ Matches candidate skills against a JD-derived skill list, but **validates agains
 | Education tier (tier_1 > tier_4) | 10% |
 
 **Hard disqualifiers (per JD):**
-- Full career at TCS/Wipro/Infosys/Cognizant/Accenture/Capgemini → `0.4x` multiplier
+- Full career at TCS/Wipro/Cognizant/Accenture/Capgemini → `0.4x` multiplier
 - Non-tech title (Marketing Manager, HR, etc.) with zero ML evidence → `0.25x` multiplier
 
 ### 3. Platform Availability — 20%
